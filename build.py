@@ -24,6 +24,7 @@ from pillar11 import MOUNJARO_ZEP_BODY
 from pillar12 import RETATRUTIDE_BODY
 from pillar13 import ORFORGLIPRON_BODY
 from pillar14 import COMPOUNDED_OZEMPIC_BODY
+from pillar15 import MUSCLE_LOSS_BODY
 from article_images import ARTICLE_IMAGES
 
 # --------------------------------------------------------------------------
@@ -1246,6 +1247,15 @@ ARTICLES = [
         "body": WEGOVY_ZEP_BODY,
     },
     {
+        "slug": "glp1-muscle-loss",
+        "title": "GLP-1 & Muscle Loss: How to Keep Your Muscle (The Protocol, 2026)",
+        "tag": "Guides",
+        "date": "2026-11-29",
+        "description": "Do GLP-1s cause muscle loss? The honest data (SURMOUNT-1: ~25% of weight lost was lean mass — the same ratio as placebo) plus the concrete protocol competitors hand-wave: exact protein targets (1.2–1.6 g/kg), a minimum-effective resistance-training plan, how to pace the loss, and how to track muscle vs fat.",
+        "dek": "The lean-mass loss is mostly normal weight loss — not the drug eating your muscle. Here's the real trial data, why it gets worse (and how that's fixable), and the exact protein + training protocol to keep your muscle.",
+        "body": MUSCLE_LOSS_BODY,
+    },
+    {
         "slug": "is-compounded-semaglutide-the-same-as-ozempic",
         "title": "Is Compounded Semaglutide the Same as Ozempic? (2026)",
         "tag": "Guides",
@@ -1813,6 +1823,7 @@ FOOTER_GUIDES = [
     "retatrutide",
     "orforglipron",
     "is-compounded-semaglutide-the-same-as-ozempic",
+    "glp1-muscle-loss",
     "glp1-weight-loss-plateau",
     "embody-vs-ro-weight-loss",
     "how-much-weight-can-you-lose-glp1",
@@ -2126,6 +2137,10 @@ SOURCE_META = {
         ("Retatrutide for weight loss: availability, status and what to know", "GoodRx"),
     "https://www.healthline.com/health/drugs/retatrutide":
         ("Retatrutide: risks of using it before FDA approval", "Healthline"),
+    "https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.16275":
+        ("Body composition changes during weight reduction with tirzepatide in the SURMOUNT-1 study (DXA substudy)", "Diabetes, Obesity & Metabolism, 2025"),
+    "https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8":
+        ("ISSN Position Stand: protein and exercise", "Journal of the International Society of Sports Nutrition, 2017"),
     "https://www.goodrx.com/foundayo/what-is":
         ("Foundayo (orforglipron): uses, cost and what to know", "GoodRx"),
     "https://www.drugs.com/foundayo.html":
@@ -3671,7 +3686,8 @@ def render_article(a):
                    "glp1-side-effects", "wegovy-vs-zepbound",
                    "embody-vs-ro-weight-loss", "glp1-weight-loss-plateau",
                    "mounjaro-vs-zepbound", "retatrutide", "orforglipron",
-                   "is-compounded-semaglutide-the-same-as-ozempic"}
+                   "is-compounded-semaglutide-the-same-as-ozempic",
+                   "glp1-muscle-loss"}
     jl = [ld_article(a), ld_breadcrumb([("Home","/"),("Guides","/guides"),(a["title"], article_url(a))])]
     if a["slug"] in DRUG_GUIDES:
         jl.append(ld_drug_entities())

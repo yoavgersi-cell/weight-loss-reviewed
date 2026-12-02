@@ -26,6 +26,10 @@ ARTICLE_IMAGES = {
         "alt": "Editorial illustration of a single oral medication pill-capsule beside a small stylized clock with no hands, representing a once-daily GLP-1 weight-loss pill taken any time of day, in teal and navy tones.",
         "prompt": "A single clean stylized oral capsule-pill in the foreground beside a simple minimal circular clock face with no numerals, and a soft downward curve in the background suggesting gentle weight loss, conveying an easy anytime daily pill, generous negative space.",
     },
+    "glp1-muscle-loss": {
+        "alt": "Editorial illustration of a stylized flexed-arm muscle motif beside a medication vial and a small dumbbell, representing preserving muscle during GLP-1 weight loss, in teal and navy tones.",
+        "prompt": "A clean stylized flexed bicep/arm muscle silhouette beside a small medication injection vial and a simple minimal dumbbell, with a soft downward weight-loss curve in the background, conveying keeping strength while losing weight, flat minimal composition with generous negative space.",
+    },
     "is-compounded-semaglutide-the-same-as-ozempic": {
         "alt": "Editorial illustration of two medication vials that look alike but are subtly different — one with a verified checkmark badge, one with a question mark — representing brand Ozempic versus compounded semaglutide, in teal and navy tones.",
         "prompt": "Two stylized medication vials side by side that look similar at a glance but are subtly different in shade and finish, one marked with a simple clean checkmark emblem and the other with a small question-mark emblem, conveying 'looks the same but is it?', minimal flat composition with generous negative space.",
