@@ -26,6 +26,10 @@ ARTICLE_IMAGES = {
         "alt": "Editorial illustration of a single oral medication pill-capsule beside a small stylized clock with no hands, representing a once-daily GLP-1 weight-loss pill taken any time of day, in teal and navy tones.",
         "prompt": "A single clean stylized oral capsule-pill in the foreground beside a simple minimal circular clock face with no numerals, and a soft downward curve in the background suggesting gentle weight loss, conveying an easy anytime daily pill, generous negative space.",
     },
+    "zepbound-for-sleep-apnea": {
+        "alt": "Editorial illustration of a calm crescent moon and gentle steady breathing wave beside a medication vial, representing treating obstructive sleep apnea, in teal and navy tones.",
+        "prompt": "A calm stylized crescent moon with a smooth even breathing waveform flowing beneath it, beside a small medication injection vial, conveying restful uninterrupted sleep, serene minimal flat composition with generous negative space.",
+    },
     "glp1-muscle-loss": {
         "alt": "Editorial illustration of a stylized flexed-arm muscle motif beside a medication vial and a small dumbbell, representing preserving muscle during GLP-1 weight loss, in teal and navy tones.",
         "prompt": "A clean stylized flexed bicep/arm muscle silhouette beside a small medication injection vial and a simple minimal dumbbell, with a soft downward weight-loss curve in the background, conveying keeping strength while losing weight, flat minimal composition with generous negative space.",

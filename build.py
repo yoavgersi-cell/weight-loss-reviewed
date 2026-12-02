@@ -25,6 +25,7 @@ from pillar12 import RETATRUTIDE_BODY
 from pillar13 import ORFORGLIPRON_BODY
 from pillar14 import COMPOUNDED_OZEMPIC_BODY
 from pillar15 import MUSCLE_LOSS_BODY
+from pillar17 import ZEPBOUND_OSA_BODY
 from article_images import ARTICLE_IMAGES
 
 # --------------------------------------------------------------------------
@@ -1247,6 +1248,15 @@ ARTICLES = [
         "body": WEGOVY_ZEP_BODY,
     },
     {
+        "slug": "zepbound-for-sleep-apnea",
+        "title": "Zepbound for Sleep Apnea: What the Data Shows (2026)",
+        "tag": "Guides",
+        "date": "2026-12-02",
+        "description": "Zepbound (tirzepatide) is the first FDA-approved drug for obstructive sleep apnea (moderate-to-severe, with obesity). The SURMOUNT-OSA data (AHI cut ~50–63%, ~half reached a much milder disease state), how it compares to CPAP, who qualifies, side effects — and the coverage angle most miss: an OSA diagnosis can unlock insurance that weight-loss alone is denied, and it must be Zepbound, not Mounjaro.",
+        "dek": "The first-ever drug for sleep apnea — here's what SURMOUNT-OSA actually showed, how it fits with CPAP, and the underrated insight that an OSA diagnosis can be your best route to getting tirzepatide covered.",
+        "body": ZEPBOUND_OSA_BODY,
+    },
+    {
         "slug": "glp1-muscle-loss",
         "title": "GLP-1 & Muscle Loss: How to Keep Your Muscle (The Protocol, 2026)",
         "tag": "Guides",
@@ -1824,6 +1834,7 @@ FOOTER_GUIDES = [
     "orforglipron",
     "is-compounded-semaglutide-the-same-as-ozempic",
     "glp1-muscle-loss",
+    "zepbound-for-sleep-apnea",
     "glp1-weight-loss-plateau",
     "embody-vs-ro-weight-loss",
     "how-much-weight-can-you-lose-glp1",
@@ -2141,6 +2152,10 @@ SOURCE_META = {
         ("Body composition changes during weight reduction with tirzepatide in the SURMOUNT-1 study (DXA substudy)", "Diabetes, Obesity & Metabolism, 2025"),
     "https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8":
         ("ISSN Position Stand: protein and exercise", "Journal of the International Society of Sports Nutrition, 2017"),
+    "https://pubmed.ncbi.nlm.nih.gov/38912654/":
+        ("Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity (SURMOUNT-OSA trials)", "New England Journal of Medicine, 2024 (PubMed)"),
+    "https://medlineplus.gov/sleepapnea.html":
+        ("Sleep apnea — overview and severity", "MedlinePlus, U.S. National Library of Medicine"),
     "https://www.goodrx.com/foundayo/what-is":
         ("Foundayo (orforglipron): uses, cost and what to know", "GoodRx"),
     "https://www.drugs.com/foundayo.html":
@@ -3687,7 +3702,7 @@ def render_article(a):
                    "embody-vs-ro-weight-loss", "glp1-weight-loss-plateau",
                    "mounjaro-vs-zepbound", "retatrutide", "orforglipron",
                    "is-compounded-semaglutide-the-same-as-ozempic",
-                   "glp1-muscle-loss"}
+                   "glp1-muscle-loss", "zepbound-for-sleep-apnea"}
     jl = [ld_article(a), ld_breadcrumb([("Home","/"),("Guides","/guides"),(a["title"], article_url(a))])]
     if a["slug"] in DRUG_GUIDES:
         jl.append(ld_drug_entities())
