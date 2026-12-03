@@ -27,6 +27,7 @@ from pillar14 import COMPOUNDED_OZEMPIC_BODY
 from pillar15 import MUSCLE_LOSS_BODY
 from pillar16 import CHEAPEST_GLP1_BODY
 from pillar17 import ZEPBOUND_OSA_BODY
+from pillar18 import PCOS_BODY
 from article_images import ARTICLE_IMAGES
 
 # --------------------------------------------------------------------------
@@ -1249,6 +1250,15 @@ ARTICLES = [
         "body": WEGOVY_ZEP_BODY,
     },
     {
+        "slug": "glp1-for-pcos",
+        "title": "GLP-1s for PCOS: The Honest Evidence (2026)",
+        "tag": "Guides",
+        "date": "2026-12-03",
+        "description": "GLP-1s for PCOS, honestly: no GLP-1 is FDA-approved for PCOS (all off-label), but the rationale is strong — they target the insulin resistance and excess weight at the syndrome's core. What the (still preliminary) studies show on weight, insulin, androgens and cycles, GLP-1 vs metformin, the critical fertility/pregnancy must-know, and exactly what to ask your prescriber.",
+        "dek": "Strong logic, promising-but-early evidence, and one fertility rule you can't skip. Here's what the studies really show, how it compares to metformin, and the questions to bring to your prescriber.",
+        "body": PCOS_BODY,
+    },
+    {
         "slug": "cheapest-way-to-get-glp1-2026",
         "title": "The Cheapest Legit Way to Get a GLP-1 (2026)",
         "tag": "Guides",
@@ -1846,6 +1856,7 @@ FOOTER_GUIDES = [
     "glp1-muscle-loss",
     "zepbound-for-sleep-apnea",
     "cheapest-way-to-get-glp1-2026",
+    "glp1-for-pcos",
     "glp1-weight-loss-plateau",
     "embody-vs-ro-weight-loss",
     "how-much-weight-can-you-lose-glp1",
@@ -2167,6 +2178,16 @@ SOURCE_META = {
         ("Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity (SURMOUNT-OSA trials)", "New England Journal of Medicine, 2024 (PubMed)"),
     "https://medlineplus.gov/sleepapnea.html":
         ("Sleep apnea — overview and severity", "MedlinePlus, U.S. National Library of Medicine"),
+    "https://medlineplus.gov/polycysticovarysyndrome.html":
+        ("Polycystic ovary syndrome (PCOS) — overview", "MedlinePlus, U.S. National Library of Medicine"),
+    "https://www.acog.org/womens-health/faqs/polycystic-ovary-syndrome-pcos":
+        ("Polycystic Ovary Syndrome (PCOS) — FAQ", "American College of Obstetricians and Gynecologists"),
+    "https://link.springer.com/article/10.1007/s40265-026-02325-x":
+        ("Incretin-Based Anti-obesity Medications in Polycystic Ovary Syndrome: The Evidence Map", "Drugs, 2026"),
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7910049/":
+        ("Antiobesity effect of GLP-1 receptor agonists alone or with metformin in overweight/obese women with PCOS — systematic review & meta-analysis", "PubMed Central"),
+    "https://pubmed.ncbi.nlm.nih.gov/31229399/":
+        ("GLP-1 receptor agonists versus metformin in PCOS — a systematic review and meta-analysis", "2019 (PubMed)"),
     "https://www.goodrx.com/foundayo/what-is":
         ("Foundayo (orforglipron): uses, cost and what to know", "GoodRx"),
     "https://www.drugs.com/foundayo.html":
@@ -3714,7 +3735,7 @@ def render_article(a):
                    "mounjaro-vs-zepbound", "retatrutide", "orforglipron",
                    "is-compounded-semaglutide-the-same-as-ozempic",
                    "glp1-muscle-loss", "zepbound-for-sleep-apnea",
-                   "cheapest-way-to-get-glp1-2026"}
+                   "cheapest-way-to-get-glp1-2026", "glp1-for-pcos"}
     jl = [ld_article(a), ld_breadcrumb([("Home","/"),("Guides","/guides"),(a["title"], article_url(a))])]
     if a["slug"] in DRUG_GUIDES:
         jl.append(ld_drug_entities())
