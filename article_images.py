@@ -30,6 +30,14 @@ ARTICLE_IMAGES = {
         "alt": "Editorial illustration of a medication vial and an oral pill beside a few descending stacked coin shapes and a downward price arrow, representing finding the cheapest route to a GLP-1, in teal and navy tones.",
         "prompt": "A stylized medication injection vial beside a small oral pill-capsule, with a few simple abstract coin discs arranged in a descending staircase and a soft downward arrow, conveying finding the lowest-cost route, clean minimal flat composition with generous negative space.",
     },
+    "zepbound-for-sleep-apnea": {
+        "alt": "Editorial illustration of a calm crescent moon and gentle steady breathing wave beside a medication vial, representing treating obstructive sleep apnea, in teal and navy tones.",
+        "prompt": "A calm stylized crescent moon with a smooth even breathing waveform flowing beneath it, beside a small medication injection vial, conveying restful uninterrupted sleep, serene minimal flat composition with generous negative space.",
+    },
+    "glp1-muscle-loss": {
+        "alt": "Editorial illustration of a stylized flexed-arm muscle motif beside a medication vial and a small dumbbell, representing preserving muscle during GLP-1 weight loss, in teal and navy tones.",
+        "prompt": "A clean stylized flexed bicep/arm muscle silhouette beside a small medication injection vial and a simple minimal dumbbell, with a soft downward weight-loss curve in the background, conveying keeping strength while losing weight, flat minimal composition with generous negative space.",
+    },
     "is-compounded-semaglutide-the-same-as-ozempic": {
         "alt": "Editorial illustration of two medication vials that look alike but are subtly different — one with a verified checkmark badge, one with a question mark — representing brand Ozempic versus compounded semaglutide, in teal and navy tones.",
         "prompt": "Two stylized medication vials side by side that look similar at a glance but are subtly different in shade and finish, one marked with a simple clean checkmark emblem and the other with a small question-mark emblem, conveying 'looks the same but is it?', minimal flat composition with generous negative space.",
