@@ -25,6 +25,7 @@ from pillar12 import RETATRUTIDE_BODY
 from pillar13 import ORFORGLIPRON_BODY
 from pillar14 import COMPOUNDED_OZEMPIC_BODY
 from pillar15 import MUSCLE_LOSS_BODY
+from pillar16 import CHEAPEST_GLP1_BODY
 from pillar17 import ZEPBOUND_OSA_BODY
 from article_images import ARTICLE_IMAGES
 
@@ -1248,6 +1249,15 @@ ARTICLES = [
         "body": WEGOVY_ZEP_BODY,
     },
     {
+        "slug": "cheapest-way-to-get-glp1-2026",
+        "title": "The Cheapest Legit Way to Get a GLP-1 (2026)",
+        "tag": "Guides",
+        "date": "2026-11-30",
+        "description": "The cheapest legitimate way to get a GLP-1 in 2026, ranked by your situation — no affiliate spin. Insurance copay ($0–50) beats everything; then Medicare Bridge (~$50); then self-pay: oral pills (~$149) < Zepbound vials (~$299+) < Wegovy pen (~$349) < Mounjaro (~$499). Plus the traps that inflate the 'cheap' price, and the honest compounded caveat.",
+        "dek": "Not one drug — the route that fits you. Here's the ranked, no-spin map of the cheapest legit paths (by situation), the 2026 prices, and the traps that quietly inflate the 'cheap' price.",
+        "body": CHEAPEST_GLP1_BODY,
+    },
+    {
         "slug": "zepbound-for-sleep-apnea",
         "title": "Zepbound for Sleep Apnea: What the Data Shows (2026)",
         "tag": "Guides",
@@ -1835,6 +1845,7 @@ FOOTER_GUIDES = [
     "is-compounded-semaglutide-the-same-as-ozempic",
     "glp1-muscle-loss",
     "zepbound-for-sleep-apnea",
+    "cheapest-way-to-get-glp1-2026",
     "glp1-weight-loss-plateau",
     "embody-vs-ro-weight-loss",
     "how-much-weight-can-you-lose-glp1",
@@ -3702,7 +3713,8 @@ def render_article(a):
                    "embody-vs-ro-weight-loss", "glp1-weight-loss-plateau",
                    "mounjaro-vs-zepbound", "retatrutide", "orforglipron",
                    "is-compounded-semaglutide-the-same-as-ozempic",
-                   "glp1-muscle-loss", "zepbound-for-sleep-apnea"}
+                   "glp1-muscle-loss", "zepbound-for-sleep-apnea",
+                   "cheapest-way-to-get-glp1-2026"}
     jl = [ld_article(a), ld_breadcrumb([("Home","/"),("Guides","/guides"),(a["title"], article_url(a))])]
     if a["slug"] in DRUG_GUIDES:
         jl.append(ld_drug_entities())
