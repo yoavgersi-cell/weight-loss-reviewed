@@ -26,6 +26,10 @@ ARTICLE_IMAGES = {
         "alt": "Editorial illustration of a single oral medication pill-capsule beside a small stylized clock with no hands, representing a once-daily GLP-1 weight-loss pill taken any time of day, in teal and navy tones.",
         "prompt": "A single clean stylized oral capsule-pill in the foreground beside a simple minimal circular clock face with no numerals, and a soft downward curve in the background suggesting gentle weight loss, conveying an easy anytime daily pill, generous negative space.",
     },
+    "glp1-food-noise": {
+        "alt": "Editorial illustration of a calm human head silhouette with chaotic scribbles quieting into a smooth line, beside a small medication vial, representing GLP-1s quieting mental food noise, in teal and navy tones.",
+        "prompt": "A clean stylized side-profile head silhouette with a tangle of chaotic scribble lines inside that smooth into a single calm flat line toward one side, beside a small medication injection vial, conveying mental chatter going quiet, minimal flat composition with generous negative space, no realistic facial features.",
+    },
     "cheapest-way-to-get-glp1-2026": {
         "alt": "Editorial illustration of a medication vial and an oral pill beside a few descending stacked coin shapes and a downward price arrow, representing finding the cheapest route to a GLP-1, in teal and navy tones.",
         "prompt": "A stylized medication injection vial beside a small oral pill-capsule, with a few simple abstract coin discs arranged in a descending staircase and a soft downward arrow, conveying finding the lowest-cost route, clean minimal flat composition with generous negative space.",
