@@ -28,6 +28,7 @@ from pillar15 import MUSCLE_LOSS_BODY
 from pillar16 import CHEAPEST_GLP1_BODY
 from pillar17 import ZEPBOUND_OSA_BODY
 from pillar18 import PCOS_BODY
+from pillar19 import FOOD_NOISE_BODY
 from article_images import ARTICLE_IMAGES
 
 # --------------------------------------------------------------------------
@@ -1250,6 +1251,15 @@ ARTICLES = [
         "body": WEGOVY_ZEP_BODY,
     },
     {
+        "slug": "glp1-food-noise",
+        "title": "Food Noise: What It Is and How GLP-1s Silence It (2026)",
+        "tag": "Guides",
+        "date": "2026-12-03",
+        "description": "\"Food noise\" — the constant intrusive mental chatter about food — explained: what it really is (hedonic hunger / food-cue reactivity), the brain mechanism by which GLP-1s quiet it (reward circuitry, not just appetite), and why it's the most underrated benefit of these drugs. Honest about the early, mixed brain-imaging evidence — and why the quiet is the reason weight loss sticks.",
+        "dek": "The mental chatter about food that makes willpower a full-time job — and goes quiet on a GLP-1. Here's what food noise actually is, the brain science (honestly), and why reclaimed mental bandwidth is the underrated win.",
+        "body": FOOD_NOISE_BODY,
+    },
+    {
         "slug": "glp1-for-pcos",
         "title": "GLP-1s for PCOS: The Honest Evidence (2026)",
         "tag": "Guides",
@@ -1857,6 +1867,7 @@ FOOTER_GUIDES = [
     "zepbound-for-sleep-apnea",
     "cheapest-way-to-get-glp1-2026",
     "glp1-for-pcos",
+    "glp1-food-noise",
     "glp1-weight-loss-plateau",
     "embody-vs-ro-weight-loss",
     "how-much-weight-can-you-lose-glp1",
@@ -2178,6 +2189,10 @@ SOURCE_META = {
         ("Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity (SURMOUNT-OSA trials)", "New England Journal of Medicine, 2024 (PubMed)"),
     "https://medlineplus.gov/sleepapnea.html":
         ("Sleep apnea — overview and severity", "MedlinePlus, U.S. National Library of Medicine"),
+    "https://pubmed.ncbi.nlm.nih.gov/38004203/":
+        ("What Is Food Noise? A Conceptual Model of Food Cue Reactivity", "Nutrients, 2023 (PubMed)"),
+    "https://pubmed.ncbi.nlm.nih.gov/41676468/":
+        ("Do GLP-1 Receptor Agonists Alter Brain Responses to Reward-Related Cues? A Systematic Review", "2026 (PubMed)"),
     "https://medlineplus.gov/polycysticovarysyndrome.html":
         ("Polycystic ovary syndrome (PCOS) — overview", "MedlinePlus, U.S. National Library of Medicine"),
     "https://www.acog.org/womens-health/faqs/polycystic-ovary-syndrome-pcos":
@@ -3735,7 +3750,8 @@ def render_article(a):
                    "mounjaro-vs-zepbound", "retatrutide", "orforglipron",
                    "is-compounded-semaglutide-the-same-as-ozempic",
                    "glp1-muscle-loss", "zepbound-for-sleep-apnea",
-                   "cheapest-way-to-get-glp1-2026", "glp1-for-pcos"}
+                   "cheapest-way-to-get-glp1-2026", "glp1-for-pcos",
+                   "glp1-food-noise"}
     jl = [ld_article(a), ld_breadcrumb([("Home","/"),("Guides","/guides"),(a["title"], article_url(a))])]
     if a["slug"] in DRUG_GUIDES:
         jl.append(ld_drug_entities())
