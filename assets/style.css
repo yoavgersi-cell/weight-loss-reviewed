@@ -272,6 +272,13 @@ p { margin: 0 0 1em; }
 .vs-hero .lede { color: var(--ink-soft); max-width: 60ch; margin: 0 auto; }
 .vs-hero .flag { display: inline-flex; gap: 8px; background: var(--surface); border: 1px solid var(--line); color: var(--muted);
   padding: 5px 13px; border-radius: 999px; font-family: var(--sans); font-size: .76rem; font-weight: 600; margin-bottom: 22px; }
+@media (max-width: 640px){
+  .vs-hero .wrap { padding-top: 10px; padding-bottom: 20px; }
+  .vs-hero .crumbs { padding-top: 10px; }
+  .vs-hero .flag { margin: 10px 0 14px; }
+  .vs-hero h1 { font-size: clamp(1.75rem, 7.5vw, 2.3rem); margin-bottom: .25em; }
+  .vs-hero .lede { font-size: 1rem; }
+}
 
 /* creative versus masthead — two logos flanking a VS medallion */
 .vs-mast { display: flex; align-items: center; justify-content: center; gap: 26px; margin: 4px 0 24px; }

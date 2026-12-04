@@ -109,9 +109,9 @@ PROVIDERS = {
         "score": 9.4,
         "tier": "$$",
         "best_for": "Best overall value",
-        "highlight": "Flat $49/mo locked in — meds shipped in 1–2 days.",
+        "highlight": "GLP-1 from $49/mo (promo) — meds shipped in 1–2 days.",
         "bullets": [
-            "Flat, locked-in $49/mo pricing (semaglutide)",
+            "Compounded semaglutide from $49/mo (promo rate)",
             "Compounded semaglutide & tirzepatide injections",
             "Free 1–2 day shipping from licensed US pharmacies",
         ],
@@ -526,20 +526,20 @@ RUBRIC = {
 
 PDATA = {
     "embody": {
-        "price": 49, "unit": "/mo", "struct": "Flat, locked-in — includes medication",
+        "price": 49, "unit": "/mo", "struct": "Low promo price — includes medication",
         "price_note": "embody advertises $49/mo compounded semaglutide and $99/mo compounded tirzepatide (promotional rates anchored against a ~$200 regular price), with free 1–2 day shipping. Note the catch buyers report: the lowest advertised price can require paying up front for a full year, while month-to-month is billed higher (reviewers cite ~$129), and refunds after cancelling can be slow. Confirm exactly what you'll be charged, the billing term, and the refund policy at checkout before you commit",
         "meds": "Compounded semaglutide & tirzepatide", "form": "Weekly injection",
         "visit": "Clinician-reviewed telehealth (no clinic visits)", "insurance": "Cash-pay (HSA/FSA)",
         "avail": "Ships nationwide in 1–2 days", "included": "Medication, clinician Rx, free 1–2 day shipping, ongoing nursing support",
-        "tagline": "Compounded GLP-1 injections at a flat, locked-in $49/mo.",
+        "tagline": "Compounded GLP-1 injections from $49/mo (promotional rate).",
         "as_of": "Dec 2026", "src": "joinem.co", "src_url": "https://joinem.co/",
         "plans": [
             {"drug": "Semaglutide", "cls": "sema", "name": "Compounded Semaglutide Injection",
              "img": "/assets/products/embody-sema.png",
-             "price": "$49", "unit": "/mo", "cond": "Flat, locked-in monthly price · promotional rate, seen Dec 2026", "ship": "Free 1–2 day shipping"},
+             "price": "$49", "unit": "/mo", "cond": "Promotional monthly price · lowest rate may require annual prepay · seen Dec 2026", "ship": "Free 1–2 day shipping"},
             {"drug": "Tirzepatide", "cls": "tirz", "name": "Compounded Tirzepatide Injection",
              "img": "/assets/products/embody-tirz.png",
-             "price": "$99", "unit": "/mo", "cond": "Flat, locked-in monthly price · promotional rate, seen Dec 2026", "ship": "Free 1–2 day shipping"},
+             "price": "$99", "unit": "/mo", "cond": "Promotional monthly price · lowest rate may require annual prepay · seen Dec 2026", "ship": "Free 1–2 day shipping"},
         ],
         "scores": {"Value": 9.4, "Support": 8.7, "Medications": 9.2, "Transparency": 7.4},
     },
@@ -697,7 +697,7 @@ MAINT = {
     "wellmedr": 35, "shed": 199, "sprout": 249, "medgm": None,
 }
 MAINT_BASIS = {
-    "embody": "flat, locked-in — same at every dose",
+    "embody": "promo rate · lowest price may require annual prepay",
     "eden": "flat, same at every dose",
     "ro": "$149/mo membership + branded drug",
     "found": "membership + compounded drug",
@@ -2447,7 +2447,7 @@ HOME_VISITORS = SOCIAL_PROOF["number"]
 CARD_TAGLINE = {
     "ro":         "Most established brand — full FDA-approved GLP-1 suite",
     "found":      "Branded + compounded GLP-1 with real coaching built in",
-    "embody":     "Compounded GLP-1 injections — flat $49/mo, locked in",
+    "embody":     "Compounded GLP-1 injections from $49/mo (promo rate)",
     "eden":       "Flat price, every dose — $99 semaglutide, $129 tirzepatide",
     "medgm":      "Compounded, a daily oral tablet, or branded Zepbound",
     "altrx":      "One of the lowest-cost compounded GLP-1 programs",
