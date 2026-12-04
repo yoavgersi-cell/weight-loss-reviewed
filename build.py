@@ -129,7 +129,7 @@ PROVIDERS = {
             "Not the cheapest month-one price on the market",
             "Coaching depth is more than some people who just want a script want",
         ],
-        "verdict": "embody is our top pick because it does the boring things well: you actually talk to a clinician, the medication plan bends when supply or budget changes, and the coaching keeps showing up. It's not the rock-bottom price, but it's the program most likely to still be working for you in month six.",
+        "verdict": "embody is our top pick because it does the boring things well: you actually talk to a clinician, the medication plan bends when supply or budget changes, and the coaching keeps showing up. It's not the rock-bottom price, but it's the program most likely to still be working for you in month six. New to compounded meds? It's worth understanding <a href=\"/guides/is-compounded-semaglutide-the-same-as-ozempic\">how compounded semaglutide compares to Ozempic</a> before you start.",
         "summary": "A full-service telehealth weight-loss program built around GLP-1 medications, live clinician visits, and ongoing coaching. embody positions itself as an end-to-end plan rather than a prescription vending machine — and in our testing that ongoing support is what separates it from cheaper competitors.",
     },
     "eden": {
@@ -213,7 +213,7 @@ PROVIDERS = {
             "Lighter ongoing coaching than the premium programs",
             "Support is mostly async messaging rather than scheduled visits",
         ],
-        "verdict": "AltRx wins on price and speed. If you already know you want a compounded GLP-1 and don't need hand-holding, it's the most cost-effective door in. Just go in knowing the support is leaner — this is value-first, not coaching-first.",
+        "verdict": "AltRx wins on price and speed. If you already know you want a compounded GLP-1 and don't need hand-holding, it's the most cost-effective door in. Just go in knowing the support is leaner — this is value-first, not coaching-first. If budget is your priority, see where it lands among the <a href=\"/guides/cheapest-way-to-get-glp1-2026\">cheapest legit ways to get a GLP-1</a>.",
         "summary": "AltRx is a value-focused telehealth program built around compounded GLP-1 medications and a fast, streamlined intake. It trades some of the coaching depth of premium programs for a notably lower monthly cost and quick time-to-start.",
     },
     "medgm": {
@@ -419,27 +419,27 @@ PROVIDERS = {
         "score": 8.0,
         "tier": "$$",
         "best_for": "Best for whole-wellness",
-        "highlight": "A rounded, clinician-guided whole-wellness plan.",
+        "highlight": "Clinician-guided care with a 90-day money-back guarantee.",
         "bullets": [
-            "Wellness-rounded plans beyond the meds",
-            "Clinician-guided throughout",
-            "Flexible options for your goals",
+            "Compounded semaglutide & tirzepatide, clinician-reviewed",
+            "Month-to-month — cancel anytime, no separate membership",
+            "Available in 53 US jurisdictions · 90-day money-back guarantee",
         ],
         "subscores": {
             "Clinical support": 8.2, "Onboarding": 8.1, "Value": 8.1,
             "Medication access": 8.2, "App & tracking": 7.9, "Transparency": 8.0,
         },
         "pros": [
-            "Broader wellness focus, not medication-only",
-            "Clinician guidance across the plan",
-            "Flexible plans for different goals",
-            "Balanced, middle-of-the-market pricing",
+            "Clinician-guided care, not medication-only",
+            "Month-to-month plans — cancel anytime, no membership lock-in",
+            "90-day money-back guarantee lowers the risk of trying it",
+            "Available in 53 US jurisdictions (50 states + DC, PR, Guam)",
         ],
         "cons": [
-            "Doesn't lead any single category the way top picks do",
-            "App and tracking are average",
+            "Lowest advertised rates were showing under a promotion — confirm the ongoing price",
+            "App and tracking are average; lighter coaching than the premium picks",
         ],
-        "verdict": "WellMedr is a well-rounded generalist. It won't top any single category, but its whole-wellness angle and clinician guidance make it a dependable all-rounder for people who want a balanced plan rather than a specialist one.",
+        "verdict": "WellMedr is a dependable, clinician-guided all-rounder, and its 90-day money-back guarantee genuinely lowers the risk of trying it. Its advertised rates are among the lowest here — just confirm the ongoing price at checkout, since the cheapest figures were showing under a promotion when we looked. Compare it against every route in our <a href=\"/guides/cheapest-way-to-get-glp1-2026\">cheapest legit ways to get a GLP-1</a> guide.",
         "summary": "WellMedr takes a rounded, clinician-guided approach to weight management that considers wellness beyond the medication itself. It's a balanced all-rounder rather than a category leader.",
     },
     "shed": {
@@ -527,19 +527,19 @@ RUBRIC = {
 PDATA = {
     "embody": {
         "price": 49, "unit": "/mo", "struct": "Flat, locked-in — includes medication",
-        "price_note": "embody publishes flat, locked-in monthly plans — currently a pre-Black-Friday sale of $49/mo compounded semaglutide and $99/mo compounded tirzepatide (anchored against a $299 regular price), with free 1–2 day shipping and no insurance, clinic visits or hidden fees. The sale rate is promoted as limited-time, so confirm your locked-in price at checkout",
+        "price_note": "embody publishes flat, locked-in monthly plans — currently $49/mo compounded semaglutide and $99/mo compounded tirzepatide (promotional rates anchored against a ~$200 regular price), with free 1–2 day shipping and no insurance, clinic visits or hidden fees. The promo rate is limited-time, so confirm your locked-in price at checkout",
         "meds": "Compounded semaglutide & tirzepatide", "form": "Weekly injection",
         "visit": "Clinician-reviewed telehealth (no clinic visits)", "insurance": "Cash-pay (HSA/FSA)",
         "avail": "Ships nationwide in 1–2 days", "included": "Medication, clinician Rx, free 1–2 day shipping, ongoing nursing support",
         "tagline": "Compounded GLP-1 injections at a flat, locked-in $49/mo.",
-        "as_of": "Nov 2026", "src": "joinem.co", "src_url": "https://joinem.co/",
+        "as_of": "Dec 2026", "src": "joinem.co", "src_url": "https://joinem.co/",
         "plans": [
             {"drug": "Semaglutide", "cls": "sema", "name": "Compounded Semaglutide Injection",
              "img": "/assets/products/embody-sema.png",
-             "price": "$49", "unit": "/mo", "cond": "Flat, locked-in monthly price · pre-Black-Friday rate, seen Nov 2026", "ship": "Free 1–2 day shipping"},
+             "price": "$49", "unit": "/mo", "cond": "Flat, locked-in monthly price · promotional rate, seen Dec 2026", "ship": "Free 1–2 day shipping"},
             {"drug": "Tirzepatide", "cls": "tirz", "name": "Compounded Tirzepatide Injection",
              "img": "/assets/products/embody-tirz.png",
-             "price": "$99", "unit": "/mo", "cond": "Flat, locked-in monthly price · pre-Black-Friday rate, seen Nov 2026", "ship": "Free 1–2 day shipping"},
+             "price": "$99", "unit": "/mo", "cond": "Flat, locked-in monthly price · promotional rate, seen Dec 2026", "ship": "Free 1–2 day shipping"},
         ],
         "scores": {"Value": 9.4, "Support": 8.7, "Medications": 9.2, "Transparency": 7.4},
     },
@@ -583,12 +583,12 @@ PDATA = {
     },
     "altrx": {
         "price": 89, "unit": "/mo", "struct": "All-in, includes medication",
-        "price_note": "The $89/mo promo (semaglutide; tirzepatide from $149/mo) ran through Sep 5, 2026 and has ended; current standard pricing is not clearly published — confirm at checkout",
+        "price_note": "AltRx again advertises $89/mo for compounded semaglutide — among the lowest bundled prices here — with compounded tirzepatide from about $149/mo and no membership; a higher ~$199/mo rate is shown as the regular anchor. Seen Dec 2026, so confirm your locked-in price at checkout",
         "meds": "Compounded semaglutide & tirzepatide", "form": "Weekly injection",
         "visit": "Async, video when needed", "insurance": "Cash-pay",
         "avail": "Not stated", "included": "Consult, medication, tracking app, free shipping",
         "tagline": "One of the lowest bundled prices, with clear, no-membership pricing.",
-        "as_of": "Sep 2026", "src": "altrx.com", "src_url": "https://www.altrx.com/products/compounded-semaglutide",
+        "as_of": "Dec 2026", "src": "altrx.com", "src_url": "https://www.altrx.com/products/compounded-semaglutide",
         "scores": {"Value": 9.4, "Support": 8.7, "Medications": 8.8, "Transparency": 7.4},
     },
     "medvi": {
@@ -652,13 +652,13 @@ PDATA = {
         "scores": {"Value": 7.8, "Support": 7.2, "Medications": 9.0, "Transparency": 8.0},
     },
     "wellmedr": {
-        "price": 49, "unit": "/mo", "struct": "All-in, includes medication",
-        "price_note": "Lowest rate on 12-month prepay; month-to-month advertised at $88/mo; tirzepatide from ~$89/mo",
+        "price": 35, "unit": "/mo", "struct": "All-in, includes medication",
+        "price_note": "WellMedr currently advertises compounded semaglutide from $35/mo and tirzepatide from $65/mo, month-to-month with cancel-anytime and no separate membership fee; these rates were showing under a Black Friday promotion when we checked, so confirm the ongoing price, dates and refund terms at checkout. A 90-day money-back guarantee is advertised",
         "meds": "Compounded semaglutide & tirzepatide", "form": "Weekly injection",
         "visit": "Async intake + video/messaging", "insurance": "Cash-pay",
-        "avail": "All 50 states", "included": "Medication, provider review, home delivery, 90-day guarantee",
-        "tagline": "Among the lowest advertised rates — but the $49 figure needs a long prepay to reach.",
-        "as_of": "Sep 2026", "src": "exploretreatments.com", "src_url": "https://www.exploretreatments.com/wellmedr-glp1-weight-loss-review/",
+        "avail": "50 states + DC, Puerto Rico & Guam (53 jurisdictions)", "included": "Medication, provider review, home delivery, 90-day money-back guarantee",
+        "tagline": "Among the lowest advertised month-to-month rates — from $35/mo, with a 90-day money-back guarantee.",
+        "as_of": "Dec 2026", "src": "wellmedr.com", "src_url": "https://wellmedr.com/pages/get-started-weight-loss",
         "scores": {"Value": 9.4, "Support": 7.8, "Medications": 8.4, "Transparency": 6.8},
     },
     "shed": {
@@ -692,9 +692,9 @@ PDATA = {
 # publishing — prices change monthly.
 # --------------------------------------------------------------------------
 MAINT = {
-    "embody": 49, "eden": 99, "ro": 298, "found": 199, "altrx": None, "medvi": 299,
+    "embody": 49, "eden": 99, "ro": 298, "found": 199, "altrx": 89, "medvi": 299,
     "trimrx": 253, "healthrx": 125, "bmimd": 129, "directmeds": 297,
-    "wellmedr": 129, "shed": 199, "sprout": 249, "medgm": None,
+    "wellmedr": 35, "shed": 199, "sprout": 249, "medgm": None,
 }
 MAINT_BASIS = {
     "embody": "flat, locked-in — same at every dose",
@@ -706,7 +706,8 @@ MAINT_BASIS = {
     "healthrx": "month-to-month; ~$97/mo on the longest plan",
     "bmimd": "paying month-to-month",
     "directmeds": "injectable semaglutide",
-    "wellmedr": "paying month-to-month",
+    "altrx": "all-in, lowest bundled rate · confirm at checkout",
+    "wellmedr": "month-to-month · promo rate seen Dec 2026, confirm ongoing",
     "shed": "from — rises with dose",
     "sprout": "ongoing semaglutide",
 }
