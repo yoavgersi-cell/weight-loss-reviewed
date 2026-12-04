@@ -26,6 +26,10 @@ ARTICLE_IMAGES = {
         "alt": "Editorial illustration of a single oral medication pill-capsule beside a small stylized clock with no hands, representing a once-daily GLP-1 weight-loss pill taken any time of day, in teal and navy tones.",
         "prompt": "A single clean stylized oral capsule-pill in the foreground beside a simple minimal circular clock face with no numerals, and a soft downward curve in the background suggesting gentle weight loss, conveying an easy anytime daily pill, generous negative space.",
     },
+    "glp1-for-pcos": {
+        "alt": "Editorial illustration representing PCOS and metabolic health, showing a stylized ovary-and-cycle motif beside a medication vial and a gentle balance symbol, in soft teal and navy tones.",
+        "prompt": "A calm stylized motif combining a simple abstract ovary/cycle circular symbol with a small medication injection vial and a soft balance or equilibrium element, suggesting hormonal and metabolic balance, clean minimal flat composition with generous negative space, no anatomical realism.",
+    },
     "cheapest-way-to-get-glp1-2026": {
         "alt": "Editorial illustration of a medication vial and an oral pill beside a few descending stacked coin shapes and a downward price arrow, representing finding the cheapest route to a GLP-1, in teal and navy tones.",
         "prompt": "A stylized medication injection vial beside a small oral pill-capsule, with a few simple abstract coin discs arranged in a descending staircase and a soft downward arrow, conveying finding the lowest-cost route, clean minimal flat composition with generous negative space.",
