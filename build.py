@@ -126,8 +126,8 @@ PROVIDERS = {
             "Clear, itemized pricing before you commit to anything",
         ],
         "cons": [
-            "Not the cheapest month-one price on the market",
-            "Coaching depth is more than some people who just want a script want",
+            "Some buyers report billing surprises and slow refunds — confirm the exact price, billing term and refund policy before you prepay",
+            "The lowest advertised rate can require a full-year prepay; month-to-month is billed higher",
         ],
         "verdict": "embody is our top pick because it does the boring things well: you actually talk to a clinician, the medication plan bends when supply or budget changes, and the coaching keeps showing up. It's not the rock-bottom price, but it's the program most likely to still be working for you in month six. New to compounded meds? It's worth understanding <a href=\"/guides/is-compounded-semaglutide-the-same-as-ozempic\">how compounded semaglutide compares to Ozempic</a> before you start.",
         "summary": "A full-service telehealth weight-loss program built around GLP-1 medications, live clinician visits, and ongoing coaching. embody positions itself as an end-to-end plan rather than a prescription vending machine — and in our testing that ongoing support is what separates it from cheaper competitors.",
@@ -527,7 +527,7 @@ RUBRIC = {
 PDATA = {
     "embody": {
         "price": 49, "unit": "/mo", "struct": "Flat, locked-in — includes medication",
-        "price_note": "embody publishes flat, locked-in monthly plans — currently $49/mo compounded semaglutide and $99/mo compounded tirzepatide (promotional rates anchored against a ~$200 regular price), with free 1–2 day shipping and no insurance, clinic visits or hidden fees. The promo rate is limited-time, so confirm your locked-in price at checkout",
+        "price_note": "embody advertises $49/mo compounded semaglutide and $99/mo compounded tirzepatide (promotional rates anchored against a ~$200 regular price), with free 1–2 day shipping. Note the catch buyers report: the lowest advertised price can require paying up front for a full year, while month-to-month is billed higher (reviewers cite ~$129), and refunds after cancelling can be slow. Confirm exactly what you'll be charged, the billing term, and the refund policy at checkout before you commit",
         "meds": "Compounded semaglutide & tirzepatide", "form": "Weekly injection",
         "visit": "Clinician-reviewed telehealth (no clinic visits)", "insurance": "Cash-pay (HSA/FSA)",
         "avail": "Ships nationwide in 1–2 days", "included": "Medication, clinician Rx, free 1–2 day shipping, ongoing nursing support",
@@ -810,38 +810,71 @@ def real_price_block(slug, cls=""):
 # to show quotes without an aggregate score.
 USER_REVIEWS = {
     "embody": {
-        "source": "Trustpilot", "rating": 3.8, "count": "10,585", "review_tag": "Invited review",
+        "source": "Trustpilot", "rating": 4.1, "count": "15,872", "review_tag": "Invited review",
         "url": "https://www.trustpilot.com/review/joinem.co",
-        "summary": ("Across more than 10,500 Trustpilot reviews, embody averages 3.8 out of 5. Reviewers "
-                    "consistently praise a fast, straightforward sign-up and clinicians who are thorough, "
-                    "attentive and clear about the plan. The recurring complaints are just as consistent, and "
-                    "worth going in aware of: shipping delays and long waits for medication, and unhelpful "
-                    "customer support when sorting out membership or billing issues."),
+        "summary": ("Across more than 15,800 Trustpilot reviews, embody averages about 4.1 out of 5 — but read that "
+                    "with context: it's a claimed profile on a paid Trustpilot subscription, and the great majority of "
+                    "the glowing 5-star reviews are marked “Invited,” which lifts the average. The invited reviews "
+                    "praise a fast sign-up, named support reps who follow up, and medication that arrives on time and "
+                    "cold. The unprompted critical reviews are consistent and worth going in aware of: billing surprises "
+                    "(people signing up for an advertised price and being charged more, or told the low price needs an "
+                    "annual prepay) with a slow refund process, plus shipping delays and support that can take several "
+                    "escalations when something goes wrong."),
         # Honest qualitative themes drawn from the aggregate record and the quotes
         # below — NOT per-review counts (we don't transcribe the full review set).
         "praise": [
-            ("Fast, straightforward sign-up", "Reviewers repeatedly describe a quick, low-friction intake and getting started without hassle."),
-            ("Thorough, attentive clinicians", "A common theme is providers who take time, answer questions and feel personal rather than rushed."),
-            ("Clear about the plan and doses", "Members note clinicians who explain the plan and dose changes clearly before moving them up."),
+            ("Medication on time and cold", "The most common positive: refills arrive promptly, well-packaged and still cold, month after month."),
+            ("Named support reps who follow up", "Many members name individual reps and nurses who respond quickly, answer questions and check in on their progress."),
+            ("Real results at a low price", "Longer-term members report steady weight loss and better labs (blood pressure, cholesterol) on embody's low-priced compounded plans."),
         ],
         "complaints": [
-            ("Shipping delays and medication waits", "The most consistent complaint: slow shipping and long waits to actually receive medication."),
-            ("Support on membership & billing", "Reviewers report unhelpful or slow customer support when sorting out membership or billing issues."),
-            ("Appointment scheduling friction", "A minority describe long waits for an appointment or needing several reschedules."),
+            ("Billing surprises & slow refunds", "The sharpest unprompted theme: members say they signed up for an advertised price and were charged more — or told the low rate needs a full-year prepay — then struggled to get a refund after cancelling."),
+            ("Shipping delays and non-delivery", "Some report paying for a month and waiting weeks, or medication never arriving, with scripted or AI replies when they chase it."),
+            ("Support stalls when something goes wrong", "A minority describe side-effect or damaged-vial issues that took multiple escalations and missed nurse callbacks to resolve."),
         ],
         "quotes": [
-            {"rating": 5, "name": "Heather", "source": "Trustpilot", "tag": "Support & communication",
-             "text": "The person I spoke to was very knowledgeable and made me feel comfortable with the process. I like the fact that there will be a follow-up email with instructions."},
-            {"rating": 4, "name": "Kristen Malone", "source": "Trustpilot", "tag": "Wait times",
-             "text": "This appointment went well, but I had to wait 3.5 weeks to get it."},
-            {"rating": 5, "name": "Donna Holz", "source": "Trustpilot", "tag": "Clinicians & care",
-             "text": "Informative and answered the questions I presented. Respectful and easy to talk to."},
-            {"rating": 4, "name": "Frances Bonaduto", "source": "Trustpilot", "tag": "Clinicians & dosing",
-             "text": "I feel my provider was listening to me and helping me understand what changes I had to make before going on my next dose."},
-            {"rating": 5, "name": "Heather Neel", "source": "Trustpilot", "tag": "Support & communication",
-             "text": "It was easy! I was heard and understood, and everyone was super friendly."},
-            {"rating": 4, "name": "Debra Parmely", "source": "Trustpilot", "tag": "Scheduling",
-             "text": "The call worked after several reschedules."},
+            {"rating": 5, "name": "David Vigilante", "source": "Trustpilot", "tag": "Results & care",
+             "text": "Embody has been great in my weight-loss journey. My blood pressure and cholesterol have gotten a lot lower… been using this for 3 months and having a lot of success."},
+            {"rating": 5, "name": "Natasha", "source": "Trustpilot", "tag": "Price & delivery",
+             "text": "Embody has the best prices around from all the research I've done. The quality of the medicine is always good. Delivery is smooth and quick."},
+            {"rating": 5, "name": "A verified customer", "source": "Trustpilot", "tag": "On-time & results",
+             "text": "I received everything on time. No problems with this company. So far I've lost 18 pounds. Very easy to get a hold of when I had questions."},
+            {"rating": 1, "name": "Susan", "source": "Trustpilot", "tag": "Billing / pricing",
+             "text": "I signed up Black Friday for the $99 a month plan. They charged me $129 and [said] I needed to pay upfront for a year to get the $99 price. Nowhere did it say that… I canceled my plan and asked for a refund."},
+            {"rating": 1, "name": "Brandy H", "source": "Trustpilot", "tag": "Quality / support",
+             "text": "My latest vial arrived… with medication leaking from under the cap. The issue was escalated four times, and I was still left waiting for a replacement."},
+            {"rating": 1, "name": "Bethany B", "source": "Trustpilot", "tag": "Patient support",
+             "text": "After my first dose I experienced severe side effects… The nurse never called as promised. I've been unable to use my medication while I wait for clinical guidance. Their patient support is abysmal."},
+        ],
+    },
+    "wellmedr": {
+        "source": "Trustpilot", "rating": 4.7, "count": "4,293", "review_tag": "Invited review",
+        "url": "https://www.trustpilot.com/review/wellmedr.com",
+        "summary": ("Across more than 4,200 Trustpilot reviews, WellMedr averages about 4.7 out of 5 — among the higher "
+                    "scores here, but read it with the same caveat as its rivals: it's a claimed profile on a paid "
+                    "Trustpilot subscription with many invited reviews, which lifts the average. The praise is "
+                    "overwhelmingly about fast, friendly customer service — members name individual reps again and "
+                    "again — plus quick, well-packaged delivery and some early results. The fewer critical reviews "
+                    "cluster around prepay and shipping-timing confusion, and requests that only got resolved after "
+                    "a second or third contact."),
+        "praise": [
+            ("Fast, friendly named support", "By far the most common theme: members repeatedly name individual reps who respond quickly, stay patient and actually resolve the issue."),
+            ("Quick, cold-chain delivery", "Many describe payment-to-doorstep in under a week, with medication arriving on time and well-packaged."),
+            ("Early results reported", "Some longer-in members report steady early weight loss — for example, down about 11 lbs by month three."),
+        ],
+        "complaints": [
+            ("Prepay & shipping-timing mismatches", "The main critical theme: confusion around annual-prepay plans and when shipments arrive — e.g., being sent a supply that expires before it's needed."),
+            ("Sometimes takes a few tries", "A minority say a request wasn't completed as promised until a second or third contact finally sorted it out."),
+        ],
+        "quotes": [
+            {"rating": 5, "name": "Tina Haynes", "source": "Trustpilot", "tag": "Speed & results",
+             "text": "The response time is amazing. From the time I made my payment to receiving my package from FedEx, it was less than a week… This is my third month and I'm down 11 lbs."},
+            {"rating": 5, "name": "Dianna", "source": "Trustpilot", "tag": "No hidden fees",
+             "text": "Brandon was amazing and put me at ease after dealing with several other companies trying to scam with hidden fees."},
+            {"rating": 5, "name": "Cyndi McNamara", "source": "Trustpilot", "tag": "Support recovery",
+             "text": "After a couple of phone calls where nothing was completed as promised, Nicole Graham was a godsend — professional, patient, and handled everything as it should've been in the first place."},
+            {"rating": 1, "name": "karen", "source": "Trustpilot", "tag": "Prepay / shipping",
+             "text": "I paid for a year's worth of meds and was told the first shipment could be postponed… yet I received a three-month supply that will expire prior to me needing it. Very disappointed and ready to cancel."},
         ],
     },
     "eden": {
