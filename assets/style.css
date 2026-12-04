@@ -1576,9 +1576,18 @@ a.vsrow:hover { background: #EDF2F8; }
 @media (max-width: 640px){
   .medopts { grid-template-columns: 1fr; }
   .ver-grid { grid-template-columns: 1fr; }
-  .rv-card { padding: 20px; }
-  .rv-hero-top { grid-template-columns: 1fr; gap: 12px; }
+  .rv-card { padding: 18px; }
+  /* Tighter, less airy hero on mobile */
+  .rv-hero .wrap { padding-top: 8px; padding-bottom: 16px; }
+  .crumbs { padding-top: 10px; }
+  .rv-hero-top { grid-template-columns: 1fr; gap: 6px; margin: 6px 0 10px; }
   .rv-hero-logo { width: auto; justify-content: flex-start; }
+  .rv-hero-logo img { height: 40px; }
+  .rv-hero-head h1 { font-size: clamp(1.7rem, 7vw, 2.1rem); }
+  .rv-offer { font-size: 1.05rem; margin-bottom: .25em; }
+  .rv-rating { gap: 8px; }
+  .rv-disc { margin-top: 10px; }
+  .rv-stack { gap: 16px; padding-top: 18px; padding-bottom: 16px; }
   .rv-method .method-grid { grid-template-columns: 1fr; }
 }
 
