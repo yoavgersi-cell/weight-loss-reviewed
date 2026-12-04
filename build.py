@@ -2402,18 +2402,6 @@ def ring(score):
 def price_struct_short(slug):
     return "+ medication" if "Membership" in PDATA[slug]["struct"] else "all-in"
 
-# Medical reviewer, shared across the TreatmentsHub network of sites. Supply the
-# real photo (assets/reviewer.jpg) and LinkedIn URL to light up the avatar and
-# the LinkedIn chip; until then the byline shows initials + name + credential.
-REVIEWER = {
-    "name": "Francheska Capistrano, RMT, MPH",
-    "short": "Francheska Capistrano",
-    "credential": "RMT, MPH",
-    "title": "Medical Content Reviewer",
-    "linkedin": "https://www.linkedin.com/in/francheskacapistrano/",
-    "photo": "/assets/reviewer.webp",
-    "date": "October 4, 2026",
-}
 
 # Social-proof visitor figure (shared with the TreatmentsHub network, per the
 # publisher). Shown in the sidebar block and as a mobile badge under the cards.
@@ -2583,20 +2571,6 @@ def render_home_sidebar():
   </div>
 </aside>"""
 
-def render_reviewer_byline():
-    rv = REVIEWER
-    av = (f'<img class="rb-photo" src="{rv["photo"]}" alt="{rv["short"]}" width="52" height="52">'
-          if rv.get("photo") else f'<span class="rb-initials">{"".join(w[0] for w in rv["short"].split()[:2])}</span>')
-    li = (f' <a class="rb-li" href="{rv["linkedin"]}" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>'
-          if rv.get("linkedin") else "")
-    return f"""<div class="reviewer-byline"><div class="wrap">
-  <span class="rb-avatar">{av}</span>
-  <div class="rb-text">
-    <div class="rb-top">{icon('shield', size=16)} Reviewed for medical accuracy by <b>{rv['name']}</b>{li}</div>
-    <div class="rb-sub">Reviewed {rv['date']} · <a href="/methodology">How we review</a></div>
-  </div>
-</div></div>"""
-
 def render_home():
     N = len(PROVIDER_ORDER)
     top = PROVIDER_ORDER[0]
@@ -2729,8 +2703,6 @@ def render_home():
     <span>{icon('clock', size=16)} Fast online process</span>
   </div>
 </div></section>
-
-{render_reviewer_byline()}
 
 <section class="section homecards" id="compare"><div class="wrap">
   <div class="home-layout">
@@ -3144,11 +3116,6 @@ def render_review(slug):
       <p class="rv-updated">{icon('clock', size=15)} Last updated: {d['as_of']}</p>
       <div class="rv-rating"><span class="rv-stars">{star_html}</span><b>{p['score']}/10</b><span class="rv-word">{score_word(p['score'])} — our rating</span></div>
     </div>
-  </div>
-  <div class="rv-reviewer">
-    <span class="rv-rev-ava">{(f'<img src="{REVIEWER["photo"]}" alt="{REVIEWER["short"]}" width="44" height="44">' if REVIEWER.get("photo") else icon('user-check', size=20))}</span>
-    <div><span class="rv-rev-by">{icon('shield', size=15)} Reviewed for medical accuracy by <b>{REVIEWER['name']}</b>{(f' <a class="rb-li" href="{REVIEWER["linkedin"]}" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>' if REVIEWER.get("linkedin") else "")}</span>
-      <span class="rv-rev-meta">Reviewed {REVIEWER['date']} · <a href="/methodology">How we review</a></span></div>
   </div>
   {big_cta}
   <p class="rv-disc">We may earn a commission from links on this page — it never affects our rankings (<a href="/disclosure">how we stay objective</a>).</p>
