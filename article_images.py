@@ -26,6 +26,10 @@ ARTICLE_IMAGES = {
         "alt": "Editorial illustration of a single oral medication pill-capsule beside a small stylized clock with no hands, representing a once-daily GLP-1 weight-loss pill taken any time of day, in teal and navy tones.",
         "prompt": "A single clean stylized oral capsule-pill in the foreground beside a simple minimal circular clock face with no numerals, and a soft downward curve in the background suggesting gentle weight loss, conveying an easy anytime daily pill, generous negative space.",
     },
+    "semaglutide-vs-tirzepatide-diabetes": {
+        "alt": "Editorial illustration of two medication injection vials side by side with a stylized descending blood-sugar line between them, representing a semaglutide-vs-tirzepatide comparison for type 2 diabetes A1c control, in teal and navy tones.",
+        "prompt": "Two clean stylized medication injection vials standing side by side, with a simple descending glucose/A1c line graph flowing between and beneath them, one vial subtly ahead, conveying a head-to-head diabetes drug comparison on blood-sugar control, clean minimal flat composition with generous negative space, no text or numerals.",
+    },
     "glp1-food-noise": {
         "alt": "Editorial illustration of a calm human head silhouette with chaotic scribbles quieting into a smooth line, beside a small medication vial, representing GLP-1s quieting mental food noise, in teal and navy tones.",
         "prompt": "A clean stylized side-profile head silhouette with a tangle of chaotic scribble lines inside that smooth into a single calm flat line toward one side, beside a small medication injection vial, conveying mental chatter going quiet, minimal flat composition with generous negative space, no realistic facial features.",

@@ -29,6 +29,7 @@ from pillar16 import CHEAPEST_GLP1_BODY
 from pillar17 import ZEPBOUND_OSA_BODY
 from pillar18 import PCOS_BODY
 from pillar19 import FOOD_NOISE_BODY
+from pillar20 import SEMA_VS_TIRZ_DIABETES_BODY
 from article_images import ARTICLE_IMAGES
 
 # --------------------------------------------------------------------------
@@ -1285,6 +1286,15 @@ ARTICLES = [
         "body": WEGOVY_ZEP_BODY,
     },
     {
+        "slug": "semaglutide-vs-tirzepatide-diabetes",
+        "title": "Semaglutide vs Tirzepatide for Type 2 Diabetes (2026)",
+        "tag": "Guides",
+        "date": "2026-12-08",
+        "description": "Semaglutide (Ozempic) vs tirzepatide (Mounjaro) for type 2 diabetes, settled by the one head-to-head trial, SURPASS-2: tirzepatide cut A1c more (~2.0-2.3 vs ~1.9 points) and got up to 92% below the 7% target vs ~81%. But the honest caveats most skip — it used semaglutide at the old 1mg dose, and semaglutide has the stronger proven cardiovascular and kidney outcome evidence. Which is better depends on your A1c goals vs your heart/kidney risk.",
+        "dek": "One trial put them head to head. Tirzepatide won on A1c and weight — but that's not the whole decision. Here's the real SURPASS-2 data, the two caveats competitors skip, and how the choice actually gets made for diabetes.",
+        "body": SEMA_VS_TIRZ_DIABETES_BODY,
+    },
+    {
         "slug": "glp1-food-noise",
         "title": "Food Noise: What It Is and How GLP-1s Silence It (2026)",
         "tag": "Guides",
@@ -1900,6 +1910,7 @@ FOOTER_GUIDES = [
     "glp1-muscle-loss",
     "zepbound-for-sleep-apnea",
     "cheapest-way-to-get-glp1-2026",
+    "semaglutide-vs-tirzepatide-diabetes",
     "glp1-for-pcos",
     "glp1-food-noise",
     "glp1-weight-loss-plateau",
@@ -2205,6 +2216,10 @@ SOURCE_META = {
         ("FDA approves Zepbound (tirzepatide) as the first drug for moderate-to-severe obstructive sleep apnea in adults with obesity", "U.S. Food & Drug Administration, 2024"),
     "https://pubmed.ncbi.nlm.nih.gov/34370970/":
         ("Tirzepatide versus Semaglutide Once Weekly in Patients with Type 2 Diabetes (SURPASS-2 trial)", "New England Journal of Medicine, 2021 (PubMed)"),
+    "https://pubmed.ncbi.nlm.nih.gov/27633186/":
+        ("Semaglutide and Cardiovascular Outcomes in Patients with Type 2 Diabetes (SUSTAIN-6 trial)", "New England Journal of Medicine, 2016 (PubMed)"),
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments":
+        ("Insulin, medicines & other diabetes treatments", "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)"),
     "https://mounjaro.lilly.com/":
         ("Mounjaro (tirzepatide) cost, savings and coverage (official)", "Eli Lilly and Company"),
     "https://www.nejm.org/doi/full/10.1056/NEJMoa2301972":
@@ -3752,7 +3767,7 @@ def render_article(a):
                    "is-compounded-semaglutide-the-same-as-ozempic",
                    "glp1-muscle-loss", "zepbound-for-sleep-apnea",
                    "cheapest-way-to-get-glp1-2026", "glp1-for-pcos",
-                   "glp1-food-noise"}
+                   "glp1-food-noise", "semaglutide-vs-tirzepatide-diabetes"}
     jl = [ld_article(a), ld_breadcrumb([("Home","/"),("Guides","/guides"),(a["title"], article_url(a))])]
     if a["slug"] in DRUG_GUIDES:
         jl.append(ld_drug_entities())
