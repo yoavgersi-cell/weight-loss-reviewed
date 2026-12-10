@@ -29,6 +29,7 @@ from pillar16 import CHEAPEST_GLP1_BODY
 from pillar17 import ZEPBOUND_OSA_BODY
 from pillar18 import PCOS_BODY
 from pillar19 import FOOD_NOISE_BODY
+from pillar21 import KEEP_WEIGHT_OFF_BODY
 from article_images import ARTICLE_IMAGES
 
 # --------------------------------------------------------------------------
@@ -1285,6 +1286,15 @@ ARTICLES = [
         "body": WEGOVY_ZEP_BODY,
     },
     {
+        "slug": "how-to-keep-weight-off-after-glp1",
+        "title": "How to Keep the Weight Off After Stopping a GLP-1 (2026)",
+        "tag": "Guides",
+        "date": "2026-12-10",
+        "description": "How to keep weight off after stopping a GLP-1, with the real regain numbers most guides skip: the STEP 1 extension (~two-thirds regained within a year), STEP 4, and SURMOUNT-4 (~14% regained off tirzepatide vs continued loss on it). Then the honest part — your three real options (stay on, lower maintenance dose, or a structured stop) and a concrete protein + resistance-training + monitoring protocol that actually moves the odds.",
+        "dek": "Regain is common but not inevitable. Here are the real trial numbers, why your body fights back, your three honest options, and the concrete maintenance protocol that determines how much you keep.",
+        "body": KEEP_WEIGHT_OFF_BODY,
+    },
+    {
         "slug": "glp1-food-noise",
         "title": "Food Noise: What It Is and How GLP-1s Silence It (2026)",
         "tag": "Guides",
@@ -1901,6 +1911,7 @@ FOOTER_GUIDES = [
     "zepbound-for-sleep-apnea",
     "cheapest-way-to-get-glp1-2026",
     "glp1-for-pcos",
+    "how-to-keep-weight-off-after-glp1",
     "glp1-food-noise",
     "glp1-weight-loss-plateau",
     "embody-vs-ro-weight-loss",
@@ -3752,7 +3763,7 @@ def render_article(a):
                    "is-compounded-semaglutide-the-same-as-ozempic",
                    "glp1-muscle-loss", "zepbound-for-sleep-apnea",
                    "cheapest-way-to-get-glp1-2026", "glp1-for-pcos",
-                   "glp1-food-noise"}
+                   "glp1-food-noise", "how-to-keep-weight-off-after-glp1"}
     jl = [ld_article(a), ld_breadcrumb([("Home","/"),("Guides","/guides"),(a["title"], article_url(a))])]
     if a["slug"] in DRUG_GUIDES:
         jl.append(ld_drug_entities())
