@@ -29,6 +29,7 @@ from pillar16 import CHEAPEST_GLP1_BODY
 from pillar17 import ZEPBOUND_OSA_BODY
 from pillar18 import PCOS_BODY
 from pillar19 import FOOD_NOISE_BODY
+from pillar22 import GLP1_ALCOHOL_BODY
 from article_images import ARTICLE_IMAGES
 
 # --------------------------------------------------------------------------
@@ -1285,6 +1286,15 @@ ARTICLES = [
         "body": WEGOVY_ZEP_BODY,
     },
     {
+        "slug": "glp1-and-alcohol",
+        "title": "GLP-1s and Alcohol: What Changes and Why (2026)",
+        "tag": "Guides",
+        "date": "2026-12-14",
+        "description": "Why so many GLP-1 users lose interest in alcohol — honestly scoped. The first randomized trial (semaglutide) didn't cut drinking days but reduced drinks per drinking day ~30% (vs ~2% placebo) and cravings; a 598,000+-record real-world study linked semaglutide to 50-56% fewer alcohol-use-disorder diagnoses. The reward-circuitry mechanism it shares with food noise, whether it's safe to drink on a GLP-1, and the honest answer to whether you should use one to cut down (no, not yet, not on your own).",
+        "dek": "Lots of users just stop wanting to drink. Here's what the research actually shows (real signal, early evidence), why it happens, whether mixing is safe, and the honest answer on using a GLP-1 to cut down.",
+        "body": GLP1_ALCOHOL_BODY,
+    },
+    {
         "slug": "glp1-food-noise",
         "title": "Food Noise: What It Is and How GLP-1s Silence It (2026)",
         "tag": "Guides",
@@ -1901,6 +1911,7 @@ FOOTER_GUIDES = [
     "zepbound-for-sleep-apnea",
     "cheapest-way-to-get-glp1-2026",
     "glp1-for-pcos",
+    "glp1-and-alcohol",
     "glp1-food-noise",
     "glp1-weight-loss-plateau",
     "embody-vs-ro-weight-loss",
@@ -2203,6 +2214,14 @@ SOURCE_META = {
         ("Weight regain after tirzepatide withdrawal — a post hoc analysis of the SURMOUNT-4 trial", "JAMA Internal Medicine, 2025"),
     "https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-obstructive-sleep-apnea":
         ("FDA approves Zepbound (tirzepatide) as the first drug for moderate-to-severe obstructive sleep apnea in adults with obesity", "U.S. Food & Drug Administration, 2024"),
+    "https://pubmed.ncbi.nlm.nih.gov/39937469/":
+        ("Once-Weekly Semaglutide in Adults With Alcohol Use Disorder: A Randomized Clinical Trial", "JAMA Psychiatry, 2025 (PubMed)"),
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11133479/":
+        ("Associations of semaglutide with incidence and recurrence of alcohol use disorder in a real-world population", "Nature Communications, 2024 (PubMed Central)"),
+    "https://pubmed.ncbi.nlm.nih.gov/39980336/":
+        ("GLP-1 Receptor Agonists: Promising Therapeutic Targets for Alcohol Use Disorder (review of reward-circuitry mechanism)", "2025 (PubMed)"),
+    "https://pubmed.ncbi.nlm.nih.gov/37295046/":
+        ("Semaglutide reduces alcohol intake and relapse-like drinking in male and female rats", "eBioMedicine, 2023 (PubMed)"),
     "https://pubmed.ncbi.nlm.nih.gov/34370970/":
         ("Tirzepatide versus Semaglutide Once Weekly in Patients with Type 2 Diabetes (SURPASS-2 trial)", "New England Journal of Medicine, 2021 (PubMed)"),
     "https://mounjaro.lilly.com/":
@@ -3752,7 +3771,7 @@ def render_article(a):
                    "is-compounded-semaglutide-the-same-as-ozempic",
                    "glp1-muscle-loss", "zepbound-for-sleep-apnea",
                    "cheapest-way-to-get-glp1-2026", "glp1-for-pcos",
-                   "glp1-food-noise"}
+                   "glp1-food-noise", "glp1-and-alcohol"}
     jl = [ld_article(a), ld_breadcrumb([("Home","/"),("Guides","/guides"),(a["title"], article_url(a))])]
     if a["slug"] in DRUG_GUIDES:
         jl.append(ld_drug_entities())
