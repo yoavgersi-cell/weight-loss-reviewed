@@ -29,6 +29,7 @@ from pillar16 import CHEAPEST_GLP1_BODY
 from pillar17 import ZEPBOUND_OSA_BODY
 from pillar18 import PCOS_BODY
 from pillar19 import FOOD_NOISE_BODY
+from pillar23 import GLP1_FERTILITY_BODY
 from article_images import ARTICLE_IMAGES
 
 # --------------------------------------------------------------------------
@@ -1285,6 +1286,15 @@ ARTICLES = [
         "body": WEGOVY_ZEP_BODY,
     },
     {
+        "slug": "glp1-fertility-and-birth-control",
+        "title": "GLP-1s, Fertility & Birth Control: The 'Ozempic Babies' Facts (2026)",
+        "tag": "Guides",
+        "date": "2026-12-17",
+        "description": "GLP-1s, fertility and birth control — the honest facts, with the nuance most coverage misses. The oral-contraceptive interaction is specific to tirzepatide (Mounjaro/Zepbound): its label advises backup contraception for 4 weeks after starting and each dose increase; semaglutide carries no such warning. 'Ozempic babies' are real but driven by weight loss restoring ovulation, not a fertility effect of the drug. Plus the pregnancy guidance: stop ~2 months before trying to conceive.",
+        "dek": "Tirzepatide can weaken the pill — semaglutide doesn't carry that warning. 'Ozempic babies' are weight loss restoring ovulation, not a fertility drug. And you shouldn't be on a GLP-1 in pregnancy. The sourced, honest detail.",
+        "body": GLP1_FERTILITY_BODY,
+    },
+    {
         "slug": "glp1-food-noise",
         "title": "Food Noise: What It Is and How GLP-1s Silence It (2026)",
         "tag": "Guides",
@@ -1901,6 +1911,7 @@ FOOTER_GUIDES = [
     "zepbound-for-sleep-apnea",
     "cheapest-way-to-get-glp1-2026",
     "glp1-for-pcos",
+    "glp1-fertility-and-birth-control",
     "glp1-food-noise",
     "glp1-weight-loss-plateau",
     "embody-vs-ro-weight-loss",
@@ -2203,6 +2214,8 @@ SOURCE_META = {
         ("Weight regain after tirzepatide withdrawal — a post hoc analysis of the SURMOUNT-4 trial", "JAMA Internal Medicine, 2025"),
     "https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-obstructive-sleep-apnea":
         ("FDA approves Zepbound (tirzepatide) as the first drug for moderate-to-severe obstructive sleep apnea in adults with obesity", "U.S. Food & Drug Administration, 2024"),
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215866s000lbl.pdf":
+        ("Mounjaro (tirzepatide) prescribing information — oral contraceptive and gastric-emptying warning", "U.S. Food & Drug Administration (Drugs@FDA)"),
     "https://pubmed.ncbi.nlm.nih.gov/34370970/":
         ("Tirzepatide versus Semaglutide Once Weekly in Patients with Type 2 Diabetes (SURPASS-2 trial)", "New England Journal of Medicine, 2021 (PubMed)"),
     "https://mounjaro.lilly.com/":
@@ -3752,7 +3765,7 @@ def render_article(a):
                    "is-compounded-semaglutide-the-same-as-ozempic",
                    "glp1-muscle-loss", "zepbound-for-sleep-apnea",
                    "cheapest-way-to-get-glp1-2026", "glp1-for-pcos",
-                   "glp1-food-noise"}
+                   "glp1-food-noise", "glp1-fertility-and-birth-control"}
     jl = [ld_article(a), ld_breadcrumb([("Home","/"),("Guides","/guides"),(a["title"], article_url(a))])]
     if a["slug"] in DRUG_GUIDES:
         jl.append(ld_drug_entities())
