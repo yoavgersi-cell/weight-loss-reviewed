@@ -29,6 +29,7 @@ from pillar16 import CHEAPEST_GLP1_BODY
 from pillar17 import ZEPBOUND_OSA_BODY
 from pillar18 import PCOS_BODY
 from pillar19 import FOOD_NOISE_BODY
+from pillar24 import GLP1_HAIR_LOSS_BODY
 from article_images import ARTICLE_IMAGES
 
 # --------------------------------------------------------------------------
@@ -1285,6 +1286,15 @@ ARTICLES = [
         "body": WEGOVY_ZEP_BODY,
     },
     {
+        "slug": "glp1-and-hair-loss",
+        "title": "GLP-1s and Hair Loss: What the Data Shows (and How to Keep Your Hair) (2026)",
+        "tag": "Guides",
+        "date": "2026-12-21",
+        "description": "GLP-1s and hair loss, honestly scoped: a 2026 BMJ study found a real but small increase (~6.9 vs 5.0 cases per 1,000 person-years, ~37% relative) — and it was confined to non-scarring, reversible hair loss. The likely driver is telogen effluvium from the rapid weight loss itself, not a direct drug toxicity — the same shedding seen after crash diets, and it usually grows back. Plus a concrete protocol (pace the loss, protein, iron/zinc/vitamin D/B12) to reduce the risk.",
+        "dek": "Real but small, mostly temporary, and largely driven by the rapid weight loss itself — not the drug poisoning your follicles. Here's the data, the telogen-effluvium mechanism, and a concrete protocol to protect your hair.",
+        "body": GLP1_HAIR_LOSS_BODY,
+    },
+    {
         "slug": "glp1-food-noise",
         "title": "Food Noise: What It Is and How GLP-1s Silence It (2026)",
         "tag": "Guides",
@@ -1901,6 +1911,7 @@ FOOTER_GUIDES = [
     "zepbound-for-sleep-apnea",
     "cheapest-way-to-get-glp1-2026",
     "glp1-for-pcos",
+    "glp1-and-hair-loss",
     "glp1-food-noise",
     "glp1-weight-loss-plateau",
     "embody-vs-ro-weight-loss",
@@ -2201,6 +2212,12 @@ SOURCE_META = {
         ("Continued Weekly Semaglutide vs Placebo on Weight-Loss Maintenance (STEP 4 randomized trial)", "JAMA, 2021 (PubMed)"),
     "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2841273":
         ("Weight regain after tirzepatide withdrawal — a post hoc analysis of the SURMOUNT-4 trial", "JAMA Internal Medicine, 2025"),
+    "https://pubmed.ncbi.nlm.nih.gov/42486607/":
+        ("GLP-1 receptor agonists and risk of alopecia in type 2 diabetes — a target trial emulation", "BMJ, 2026 (PubMed)"),
+    "https://pubmed.ncbi.nlm.nih.gov/33541773/":
+        ("Telogen Effluvium: a review of the science and current obstacles", "Journal of Dermatological Science, 2021 (PubMed)"),
+    "https://pubmed.ncbi.nlm.nih.gov/946869/":
+        ("Alopecia in crash dieters (telogen effluvium after very-low-calorie dieting)", "Archives of Dermatology (PubMed)"),
     "https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-obstructive-sleep-apnea":
         ("FDA approves Zepbound (tirzepatide) as the first drug for moderate-to-severe obstructive sleep apnea in adults with obesity", "U.S. Food & Drug Administration, 2024"),
     "https://pubmed.ncbi.nlm.nih.gov/34370970/":
@@ -3752,7 +3769,7 @@ def render_article(a):
                    "is-compounded-semaglutide-the-same-as-ozempic",
                    "glp1-muscle-loss", "zepbound-for-sleep-apnea",
                    "cheapest-way-to-get-glp1-2026", "glp1-for-pcos",
-                   "glp1-food-noise"}
+                   "glp1-food-noise", "glp1-and-hair-loss"}
     jl = [ld_article(a), ld_breadcrumb([("Home","/"),("Guides","/guides"),(a["title"], article_url(a))])]
     if a["slug"] in DRUG_GUIDES:
         jl.append(ld_drug_entities())
