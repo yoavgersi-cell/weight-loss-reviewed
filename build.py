@@ -29,6 +29,7 @@ from pillar16 import CHEAPEST_GLP1_BODY
 from pillar17 import ZEPBOUND_OSA_BODY
 from pillar18 import PCOS_BODY
 from pillar19 import FOOD_NOISE_BODY
+from pillar25 import WHAT_TO_EAT_BODY
 from article_images import ARTICLE_IMAGES
 
 # --------------------------------------------------------------------------
@@ -1285,6 +1286,15 @@ ARTICLES = [
         "body": WEGOVY_ZEP_BODY,
     },
     {
+        "slug": "what-to-eat-on-glp1",
+        "title": "What to Eat on a GLP-1: The Protein-First Playbook (2026)",
+        "tag": "Guides",
+        "date": "2026-12-24",
+        "description": "What to eat on a GLP-1, as a protocol not a food list. The counterintuitive truth: the risk is undereating, not overeating — so the job is making limited food count. Protein first every meal (~1.2-1.6 g/kg) to protect the muscle rapid weight loss otherwise costs you (one trial: 1.4 vs 0.8 g/kg lost -1.9 vs -3.0 kg lean), small meals built protein-then-produce-then-carbs, fiber plus fluid to beat constipation, and the foods that trigger GLP-1 nausea to limit. With a sample day.",
+        "dek": "The risk on a GLP-1 is undereating, not overeating — so make limited food count. Protein first (with the numbers), small meals built right, eat to tame nausea and constipation, and a copy-able sample day.",
+        "body": WHAT_TO_EAT_BODY,
+    },
+    {
         "slug": "glp1-food-noise",
         "title": "Food Noise: What It Is and How GLP-1s Silence It (2026)",
         "tag": "Guides",
@@ -1901,6 +1911,7 @@ FOOTER_GUIDES = [
     "zepbound-for-sleep-apnea",
     "cheapest-way-to-get-glp1-2026",
     "glp1-for-pcos",
+    "what-to-eat-on-glp1",
     "glp1-food-noise",
     "glp1-weight-loss-plateau",
     "embody-vs-ro-weight-loss",
@@ -2217,6 +2228,10 @@ SOURCE_META = {
         ("Retatrutide: risks of using it before FDA approval", "Healthline"),
     "https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.16275":
         ("Body composition changes during weight reduction with tirzepatide in the SURMOUNT-1 study (DXA substudy)", "Diabetes, Obesity & Metabolism, 2025"),
+    "https://pubmed.ncbi.nlm.nih.gov/23592676/":
+        ("Normal vs high-protein weight-loss diets in men — effects on body composition (1.4 vs 0.8 g/kg preserved more lean mass)", "The Journal of Nutrition, 2013 (PubMed)"),
+    "https://pubmed.ncbi.nlm.nih.gov/17299116/":
+        ("Higher protein intake preserves lean mass and satiety with weight loss in women", "Journal of Nutrition, 2007 (PubMed)"),
     "https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8":
         ("ISSN Position Stand: protein and exercise", "Journal of the International Society of Sports Nutrition, 2017"),
     "https://pubmed.ncbi.nlm.nih.gov/38912654/":
@@ -3752,7 +3767,7 @@ def render_article(a):
                    "is-compounded-semaglutide-the-same-as-ozempic",
                    "glp1-muscle-loss", "zepbound-for-sleep-apnea",
                    "cheapest-way-to-get-glp1-2026", "glp1-for-pcos",
-                   "glp1-food-noise"}
+                   "glp1-food-noise", "what-to-eat-on-glp1"}
     jl = [ld_article(a), ld_breadcrumb([("Home","/"),("Guides","/guides"),(a["title"], article_url(a))])]
     if a["slug"] in DRUG_GUIDES:
         jl.append(ld_drug_entities())
