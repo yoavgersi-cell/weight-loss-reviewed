@@ -29,6 +29,7 @@ from pillar16 import CHEAPEST_GLP1_BODY
 from pillar17 import ZEPBOUND_OSA_BODY
 from pillar18 import PCOS_BODY
 from pillar19 import FOOD_NOISE_BODY
+from pillar26 import MICRODOSING_BODY
 from article_images import ARTICLE_IMAGES
 
 # --------------------------------------------------------------------------
@@ -1285,6 +1286,15 @@ ARTICLES = [
         "body": WEGOVY_ZEP_BODY,
     },
     {
+        "slug": "glp1-microdosing",
+        "title": "GLP-1 Microdosing: What It Is and Whether It Works (2026)",
+        "tag": "Guides",
+        "date": "2026-12-28",
+        "description": "GLP-1 microdosing, honestly: taking a dose below the standard approved maintenance dose (usually from compounded vials) to cut cost or side effects. The truth most coverage skips: there are no randomized trials, no FDA-approved microdose, and no standard protocol — and the low 'starting doses' (semaglutide 0.25 mg, tirzepatide 2.5 mg) are titration on-ramps, not microdoses. What one 2026 observational study actually found (low-dose tirzepatide ~5.5% vs semaglutide ~2.2% weight loss at 12 months), why people do it, the real risks, and what to ask a prescriber.",
+        "dek": "Neither hype nor dismissal. What microdosing actually means, the titration-dose confusion nobody fixes, what the (thin) evidence shows with real numbers, the real risks, and how to decide it with a prescriber.",
+        "body": MICRODOSING_BODY,
+    },
+    {
         "slug": "glp1-food-noise",
         "title": "Food Noise: What It Is and How GLP-1s Silence It (2026)",
         "tag": "Guides",
@@ -1901,6 +1911,7 @@ FOOTER_GUIDES = [
     "zepbound-for-sleep-apnea",
     "cheapest-way-to-get-glp1-2026",
     "glp1-for-pcos",
+    "glp1-microdosing",
     "glp1-food-noise",
     "glp1-weight-loss-plateau",
     "embody-vs-ro-weight-loss",
@@ -2217,6 +2228,12 @@ SOURCE_META = {
         ("Retatrutide: risks of using it before FDA approval", "Healthline"),
     "https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.16275":
         ("Body composition changes during weight reduction with tirzepatide in the SURMOUNT-1 study (DXA substudy)", "Diabetes, Obesity & Metabolism, 2025"),
+    "https://pubmed.ncbi.nlm.nih.gov/42857675/":
+        ("Comparison of cardiometabolic benefits and tolerability in patients on sustained low doses of semaglutide or tirzepatide (observational EHR analysis)", "Biology Methods & Protocols, 2026 (PubMed)"),
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/215256s000lbl.pdf":
+        ("Wegovy (semaglutide) FDA prescribing information — dosing and titration", "U.S. Food & Drug Administration"),
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/217806s000lbl.pdf":
+        ("Zepbound (tirzepatide) FDA prescribing information — dosing and titration", "U.S. Food & Drug Administration"),
     "https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8":
         ("ISSN Position Stand: protein and exercise", "Journal of the International Society of Sports Nutrition, 2017"),
     "https://pubmed.ncbi.nlm.nih.gov/38912654/":
@@ -3752,7 +3769,7 @@ def render_article(a):
                    "is-compounded-semaglutide-the-same-as-ozempic",
                    "glp1-muscle-loss", "zepbound-for-sleep-apnea",
                    "cheapest-way-to-get-glp1-2026", "glp1-for-pcos",
-                   "glp1-food-noise"}
+                   "glp1-food-noise", "glp1-microdosing"}
     jl = [ld_article(a), ld_breadcrumb([("Home","/"),("Guides","/guides"),(a["title"], article_url(a))])]
     if a["slug"] in DRUG_GUIDES:
         jl.append(ld_drug_entities())
