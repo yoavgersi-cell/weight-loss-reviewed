@@ -26,6 +26,10 @@ ARTICLE_IMAGES = {
         "alt": "Editorial illustration of a single oral medication pill-capsule beside a small stylized clock with no hands, representing a once-daily GLP-1 weight-loss pill taken any time of day, in teal and navy tones.",
         "prompt": "A single clean stylized oral capsule-pill in the foreground beside a simple minimal circular clock face with no numerals, and a soft downward curve in the background suggesting gentle weight loss, conveying an easy anytime daily pill, generous negative space.",
     },
+    "ozempic-face": {
+        "alt": "Editorial illustration of a simple human face in profile beside a downward weight-loss curve, with the cheek and temple areas shown as softly deflating rounded shapes, representing facial volume loss from rapid weight loss, in teal and navy tones.",
+        "prompt": "A clean stylized human face shown in simple geometric profile, with the cheek and temple regions suggested as softly rounded shapes that appear gently deflated or reduced, beside a soft downward curve indicating weight loss, conveying loss of facial volume, minimal flat design with generous negative space, no text, no numerals, no brand logos, not a realistic or identifiable face, no photographic detail.",
+    },
     "glp1-food-noise": {
         "alt": "Editorial illustration of a calm human head silhouette with chaotic scribbles quieting into a smooth line, beside a small medication vial, representing GLP-1s quieting mental food noise, in teal and navy tones.",
         "prompt": "A clean stylized side-profile head silhouette with a tangle of chaotic scribble lines inside that smooth into a single calm flat line toward one side, beside a small medication injection vial, conveying mental chatter going quiet, minimal flat composition with generous negative space, no realistic facial features.",
