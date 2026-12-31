@@ -29,6 +29,7 @@ from pillar16 import CHEAPEST_GLP1_BODY
 from pillar17 import ZEPBOUND_OSA_BODY
 from pillar18 import PCOS_BODY
 from pillar19 import FOOD_NOISE_BODY
+from pillar27 import OZEMPIC_FACE_BODY
 from article_images import ARTICLE_IMAGES
 
 # --------------------------------------------------------------------------
@@ -1285,6 +1286,15 @@ ARTICLES = [
         "body": WEGOVY_ZEP_BODY,
     },
     {
+        "slug": "ozempic-face",
+        "title": "Ozempic Face: What It Is, Why It Happens, and How to Prevent It (2026)",
+        "tag": "Guides",
+        "date": "2026-12-31",
+        "description": "Ozempic face, honestly: the hollowed, older look some people get after GLP-1 weight loss. The reframe that changes everything — it's not a drug side effect, it's facial fat loss (deflation of the face's fat compartments plus reduced skin elasticity), the same thing any large, rapid weight loss causes. Who's most at risk, how to prevent it (steady pace, protein, resistance training, don't over-shoot), and an honest, non-overhyped menu of treatments (fillers, biostimulators, skin-tightening, fat transfer) if it's already happened.",
+        "dek": "It's not the drug — it's fat loss. Why your facial fat compartments deflate, who's most at risk, the prevention levers you actually control, and the honest truth about fillers and the other fixes.",
+        "body": OZEMPIC_FACE_BODY,
+    },
+    {
         "slug": "glp1-food-noise",
         "title": "Food Noise: What It Is and How GLP-1s Silence It (2026)",
         "tag": "Guides",
@@ -1901,6 +1911,7 @@ FOOTER_GUIDES = [
     "zepbound-for-sleep-apnea",
     "cheapest-way-to-get-glp1-2026",
     "glp1-for-pcos",
+    "ozempic-face",
     "glp1-food-noise",
     "glp1-weight-loss-plateau",
     "embody-vs-ro-weight-loss",
@@ -2217,6 +2228,12 @@ SOURCE_META = {
         ("Retatrutide: risks of using it before FDA approval", "Healthline"),
     "https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.16275":
         ("Body composition changes during weight reduction with tirzepatide in the SURMOUNT-1 study (DXA substudy)", "Diabetes, Obesity & Metabolism, 2025"),
+    "https://pubmed.ncbi.nlm.nih.gov/26618461/":
+        ("Facial aging and volume loss across superficial and deep adipose compartments (review)", "PubMed-indexed dermatology review, 2015"),
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8405095/":
+        ("Deep facial fat compartment deflation as a primary mechanism of facial aging (narrative review)", "PMC, 2021"),
+    "https://pubmed.ncbi.nlm.nih.gov/26441111/":
+        ("Compartment-specific targeting of facial fat for volume restoration (injectables review)", "Plastic and Reconstructive Surgery (PubMed), 2015"),
     "https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8":
         ("ISSN Position Stand: protein and exercise", "Journal of the International Society of Sports Nutrition, 2017"),
     "https://pubmed.ncbi.nlm.nih.gov/38912654/":
@@ -3752,7 +3769,7 @@ def render_article(a):
                    "is-compounded-semaglutide-the-same-as-ozempic",
                    "glp1-muscle-loss", "zepbound-for-sleep-apnea",
                    "cheapest-way-to-get-glp1-2026", "glp1-for-pcos",
-                   "glp1-food-noise"}
+                   "glp1-food-noise", "ozempic-face"}
     jl = [ld_article(a), ld_breadcrumb([("Home","/"),("Guides","/guides"),(a["title"], article_url(a))])]
     if a["slug"] in DRUG_GUIDES:
         jl.append(ld_drug_entities())
